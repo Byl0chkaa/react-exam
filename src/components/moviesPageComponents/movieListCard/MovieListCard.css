@@ -1,0 +1,39 @@
+.movie-card {
+    background: #18222e;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid rgba(198, 235, 255, 0.1);
+    height: 100%;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    border-color: rgba(198, 235, 255, 0.3);
+}
+
+.movie-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-decoration: none;
+    color: #c6ebff;
+}
+
+.poster-wrapper img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px 25px 0 0;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+    gap: 15px;
+}

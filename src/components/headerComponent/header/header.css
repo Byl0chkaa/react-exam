@@ -1,0 +1,111 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+}
+.header-content{
+    width: 100%;
+    margin: 0 auto;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    flex-direction: row;
+    background: rgba(2, 21, 46, 0.92);
+    color: #c6ebff;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.logo svg{
+    width: 40px;
+    height: 40px;
+}
+svg{
+    width: 40px;
+    height: 40px;
+}
+
+.nav-list {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 50px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: #c6ebff;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-list a:hover {
+    color: #b4eff3;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.search-wrapper {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 2px 15px;
+    width: 350px;
+    display: flex;
+    align-items: center;
+}
+
+/* Сам інпут */
+.search-input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #c6ebff;
+    width: 100%;
+    height: 45px;
+    font-size: 15px;
+}
+
+.search-input::placeholder {
+    color: rgba(198, 235, 255, 0.4);
+}
+
+.notification-wrapper {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.notification-wrapper:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.notification-wrapper svg {
+    width: 24px;
+    height: 24px;
+}
